@@ -1,0 +1,72 @@
+.buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 50px;
+  justify-content: center;
+}
+
+
+.btn-clear {
+  flex: 1;
+  padding: 14px 24px;
+  background: #efefef;
+  color: #3e4043;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.btn-clear:hover {
+  background: #d1d1d1;
+  border-color: #cbd5e0;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  color: #1a202c;
+}
+
+.btn-clear:active {
+  transform: translateY(-1px);
+}
+
+
+.btn-submit {
+  flex: 1;
+  padding: 14px 24px;
+  background: #1a202c;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  letter-spacing: 0.5px;
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.3);
+}
+
+.btn-submit:hover {
+  transform: translateY(-4px);
+  background: #2a2a2a;
+  box-shadow: 0 12px 30px rgba(128, 128, 128, 0.4);
+}
+
+.btn-submit:active {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 520px) {
+  .buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-clear, .btn-submit {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+}
